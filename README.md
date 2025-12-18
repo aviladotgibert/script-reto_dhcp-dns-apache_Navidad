@@ -7,6 +7,14 @@ Crear los 3 servidores con Ubuntu Server 22.04:
 - Navidad_DNS - DNS Server (192.168.25.20)
 - Navidad_Apache - Web Server (192.168.25.30)
 
+Para empezar basta con ejecutar el script sobre la máquina:
+bash 
+```
+git clone https://github.com/aviladotgibert/script-reto_dhcp-dns-apache_Navidad.git
+sudo chmod +x setup_escape_room.sh
+sudo bash setup_escape_room.sh
+```
+
 <details>
 <summary>Haz clic para ver la solución al reto navideño!</summary>
 
