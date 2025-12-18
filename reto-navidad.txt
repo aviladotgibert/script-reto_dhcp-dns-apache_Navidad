@@ -1,0 +1,17 @@
+🎄 ESCAPE ROOM NAVIDEÑO 🎅
+
+Tu misión: Salvar la Navidad restaurando los servidores
+
+CREDENCIALES DE ACCESO:
+Usuario: admin
+Contraseña: NavidadSanta2024
+
+SERVIDORES:
+- DHCP Server: ssh admin@192.168.25.10
+- DNS Server: ssh admin@192.168.25.20  
+- Web Server: ssh admin@192.168.25.30
+
+PUNTO DE PARTIDA:
+Conectad al servidor DHCP y leed la carta en el escritorio.
+
+¡Buena suerte! 🎁
